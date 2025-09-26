@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="../CSS/Carrito.css">
+</head>
+<body>
+  <header>
+    <img src="../Imagenes/MusicZoneALT.png" alt="Logo Tienda" class="logo">
+    <h1>Carrito de Compras</h1>
+  </header>
+
+  <main class="carrito-container">
+    <!-- Producto 1 -->
+    <div class="carrito-item">
+      <img src="../Imagenes/ComboGUIFenderSquierAffinityHSSBLUE.png" alt="Guitarra Clásica">
+      <div class="detalle">
+        <h3>Combo GUI Fender Squier Affinity HSS BLUE</h3>
+        <p>$2,385,400</p>
+        <div class="cantidad">
+          <button>-</button>
+          <input type="number" value="1" min="1">
+          <button>+</button>
+        </div>
+      </div>
+      <button class="eliminar">❌</button>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="carrito-item">
+      <img src="../Imagenes/BajoFenderBKR.png" alt="Bajo Eléctrico">
+      <div class="detalle">
+        <h3>Bajo Eléctrico Fender BKR</h3>
+        <p>$2,921,900</p>
+        <div class="cantidad">
+          <button>-</button>
+          <input type="number" value="1" min="1">
+          <button>+</button>
+        </div>
+      </div>
+      <button class="eliminar">❌</button>
+    </div>
+  </main>
+
+  <aside class="resumen">
+    <h2>Resumen de compra</h2>
+    <p>Subtotal: <span>$5,306,400</span></p>
+    <p>Envío: <span>$20.000</span></p>
+    <p><strong>Total: <span>$5,326.400</span></strong></p>
+    <button class="pagar">Finalizar Compra</button>
+  </aside>
+</body>
+</html>
+
+
+

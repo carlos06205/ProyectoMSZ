@@ -1,0 +1,235 @@
+/* ==============================
+   Variables globales
+============================== */
+:root {
+    --gris-claro: #F2F2F2;
+    --beige-suave: #EAE4D5;
+    --beige-oscuro: #B6B09F;
+    --negro: #000000;
+}
+
+/* ==============================
+   Reset básico
+============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Roboto', Arial, sans-serif;;
+    line-height: 1.6;
+    color: var(--secundario);
+    background-color: var(--gris-claro);
+}
+
+/* ==============================
+   Contenedor general
+============================== */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==============================
+   Header
+============================== */
+header {
+    background: var(--negro);
+    color: var(--blanco);
+    padding: 1rem 0;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primario);
+    text-decoration: none;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: var(--blanco);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: var(--primario);
+}
+
+/* ==============================
+   Hero
+============================== */
+.hero {
+    background: url('banner.jpg') no-repeat center center/cover;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--blanco);
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    background: var(--primario);
+    color: var(--blanco);
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.hero .btn:hover {
+    background: var(--acento);
+}
+
+/* ==============================
+   Sección categorías
+============================== */
+.categorias {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.categorias h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.categorias .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--blanco);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card a {
+    display: block;
+    padding: 15px;
+    text-decoration: none; /* quitamos subrayado */
+    color: var(--negro);
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.card a:hover {
+    color: var(--acento); /* solo cambia color en hover */
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ==============================
+   Beneficios
+============================== */
+.beneficios {
+    background: var(--primario);
+    color: var(--blanco);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.beneficios h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.beneficios .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.beneficio {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.beneficios i {
+    display: block;
+    font-size: 28px;
+    margin-bottom: 8px;
+    color: var(--acento); /* corregido para que no se vea como recuadro raro */
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  pointer-events: none; /* el mapa solo se ve, no bloquea clics */
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+    background: var(--negro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Tema oscuro */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Navbar oscuro */
+body.dark-mode .navbar {
+  background-color: #1f1f1f !important;
+}
+
+/* Tarjetas en oscuro */
+body.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #f1f1f1;
+}
+
+/* Footer oscuro */
+body.dark-mode footer {
+  background-color: #1f1f1f;
+  color: #f1f1f1;
+}
+
+

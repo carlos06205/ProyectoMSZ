@@ -1,0 +1,78 @@
+/* Fuente principal */
+body {
+  font-family: 'Libre Franklin', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Encabezado */
+.header {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+  font-weight: 700;
+}
+header .logo {
+  width: 100px;   /* tamaño del logo */
+  height: auto;
+}
+/* Tarjeta de perfil */
+.perfil {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.perfil-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.avatar {
+  width: 100px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+/* Texto usuario */
+.perfil-card h2 {
+  margin: 10px 0 5px;
+  font-weight: 700;
+}
+
+.perfil-card p {
+  color: #666;
+  font-size: 14.4px;
+  margin-bottom: 20px;
+}
+
+/* Menú de enlaces */
+.perfil-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.perfil-menu a {
+  color: #000;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.perfil-menu a:hover {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}

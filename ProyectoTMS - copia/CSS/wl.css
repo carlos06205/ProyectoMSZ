@@ -1,0 +1,108 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Header */
+header {
+  text-align: center;
+  background:black;
+  color: white;
+  padding: 20px;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+header .logo {
+  width: 100px;   /* tamaño del logo */
+  height: auto;
+}
+
+/* Contenedor principal */
+.wishlist-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Cada item */
+.wishlist-item {
+  display: flex;
+  align-items: center;
+  background: white;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wishlist-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+/* Imagen */
+.wishlist-item img {
+  width: 120px;
+  height: auto;
+  border-radius: 10px;
+  margin-right: 20px;
+}
+
+/* Info */
+.info {
+  flex: 1;
+}
+
+.info h2 {
+  margin-bottom: 8px;
+  font-size: 20.8px;
+  color: #222;
+}
+
+.info p {
+  margin-bottom: 12px;
+  font-weight: bold;
+  font-size: 17.6px;
+  color: #444;
+}
+
+/* Botones */
+.btn, .btn-remove {
+  padding: 10px 15px;
+  margin-right: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14.4px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn {
+  background: #4CAF50;
+  color: white;
+}
+
+.btn:hover {
+  background: #43a047;
+}
+
+.btn-remove {
+  background: #f44336;
+  color: white;
+}
+
+.btn-remove:hover {
+  background: #d32f2f;
+}
